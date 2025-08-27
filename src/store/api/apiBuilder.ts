@@ -15,7 +15,7 @@ import updateWinner from "./Winners/updateWinner";
 export const apiBuilder = createApi({
   reducerPath: "api",
   baseQuery: fetchBaseQuery({
-    baseUrl: "http://127.0.0.1:3000",
+    baseUrl: import.meta.env.VITE_API_URL, // ✅ read from .env
   }) as ApiBuilder,
   tagTypes: ["Engine", "Cats", "Winners"],
   endpoints: (builder) => ({
