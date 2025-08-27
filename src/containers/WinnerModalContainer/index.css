@@ -1,0 +1,60 @@
+.modal-content {
+  text-align: center;
+}
+
+.custom-modal .ant-modal-content {
+  background-color: #1B4079;
+  border-radius: 5px;
+}
+
+.custom-modal .ant-modal-header {
+  background-color: #7F9C96;
+  border-radius: 10px 10px;
+  padding: 1rem;
+}
+
+.custom-modal .ant-modal-title {
+  color: #fff;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.custom-modal .ant-modal-title {
+  font-size: 2rem;
+  color: #ffffff;
+ 
+}
+
+.custom-modal .ant-modal-body {
+  padding: 2rem;
+}
+
+.custom-modal .modal-content {
+  color: #ffffff;
+  text-shadow: 1px 1px #ffffff;
+}
+
+.custom-modal .ant-modal-close {
+  color: #CBDF90;
+  margin: 1rem;
+}
+
+.winner-name,
+.winner-time {
+  font-size: 1.2rem;
+  margin: 1rem 0;
+}
+
+.winner-label {
+  color: #ffffff;
+  font-size: 1.2rem;
+}
+
+.winner-time {
+  color:#8FAD88
+;
+}
+
+.winner-name {
+  color: #323582;
+}

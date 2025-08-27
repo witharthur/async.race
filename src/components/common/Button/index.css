@@ -1,0 +1,36 @@
+.custom-button {
+  background-color: #1B4079;
+  border: none;
+  color: #fff;
+  border-radius: 5px;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+
+  padding: 10px 10px;
+  font-size: 1rem;
+  position: relative;
+  top: 0;
+  left: 0;
+  transform: translate(0, 0);
+}
+
+.custom-button:hover {
+  background-color: #1B4079;
+  color: #8FAD88;
+  transform: translate(2px, 2px);
+}
+
+.custom-button:active {
+  box-shadow: none;
+  transform: translate(4px, 4px);
+}
+
+.custom-button:disabled {
+  background-color: #0c2b04;
+  color: #fcfcfc;
+  cursor: not-allowed;
+  
+  transform: translate(0, 0);
+}

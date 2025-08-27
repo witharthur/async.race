@@ -1,0 +1,26 @@
+.finish-line {
+  position: absolute;
+  z-index: 1;
+  right: 60px;
+  top: 0;
+}
+
+.finish-line-inner {
+  position: relative;
+  width: 4px;
+  height: 100%;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+}
+
+.finish-line-text {
+  position: absolute;
+  transform: translateX(-50%) rotate(90deg);
+  white-space: nowrap;
+  color: #ff0000;
+  right: -30px;
+  font-size: 22px;
+  font-weight: bold;
+
+}

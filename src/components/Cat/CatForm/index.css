@@ -1,0 +1,14 @@
+.cat-form .ant-input,
+.cat-form .ant-color-picker-trigger {
+  margin-bottom: 1rem;
+  font-family: inherit;
+
+  transition:
+    transform 0.3s ease;
+}
+
+.cat-form .ant-input:focus {
+  box-shadow: none;
+ 
+  transform: translate(1px, 1px);
+}

@@ -1,0 +1,33 @@
+.winners-table.ant-table-wrapper .ant-table-thead>tr>th,
+.winners-table.ant-table-wrapper .ant-table-tbody>tr>td {
+  background-color: #1B4079;
+  color: white;
+  text-align: center;
+
+}
+
+.winners-table {
+  margin-bottom: 1rem;
+  border-top-right-radius: 10px;
+
+}
+
+.winners-table.ant-table-wrapper .ant-table-tbody>tr>td:nth-child(2)>svg {
+  margin-top: 0.5rem;
+}
+
+.winners-table.ant-table-wrapper .ant-table-thead>tr>th {
+  background-color: #4c5042;
+}
+
+.winners-table.ant-table-wrapper .ant-table-tbody>tr:hover>td {
+  background-color: #CBDF90;
+}
+
+.winners-table.ant-table-wrapper .ant-table-thead>tr>th:hover {
+  background-color: #CBDF90;
+}
+
+.winners-table.ant-table-wrapper .ant-table-thead>tr>th:nth-child(2):hover {
+  background-color: #CBDF90;
+}
